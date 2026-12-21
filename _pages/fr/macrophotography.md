@@ -15,7 +15,7 @@ redirect_from:
 
 {% include toc %}
 
-Vous trouverez l'ensemble de mes clichés et posts sur ma page Instagram : https://www.instagram.com/cometicon.macros/
+
 
 *Comment arrives-tu à produire ces images ?*  
 *Quel est ton matériel ?*  
