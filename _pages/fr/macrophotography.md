@@ -29,7 +29,7 @@ Quoique...
 
 En fait, pas du tout.
 
-## La théorie, on s'en tamponne un peu
+## La théorie, une limite purement physique
 Le truc, c'est qu'en pratique, on juge une photo à son rendu, pas à sa fiche technique. 
 
 Et c'est là que le *zbeul* commence : le facteur de recadrage. Un rapport 1:1 sur un capteur moyen format (très grand) ne donnera pas le même résultat visuel qu'un 1:1 sur un capteur APS-C (petit). Ajoutez à cela la définition folle des capteurs actuels qui permet de recadrer dans l'image, et vous comprenez pourquoi la théorie devient vite relative.
