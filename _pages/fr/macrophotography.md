@@ -42,14 +42,35 @@ La macrophotographie, c'est exactement l'inverse. Et c'est là la beauté de la 
 
 Alors, attention, il y a un piège. Y’a les puristes qui vont vous dire : "Oh non, ça c’est de la proxiphotographie, pas de la macro...". Ils sont très investis dans la vie, ces gens-là. La différence ? Elle tient à un truc qu’ils appellent le "rapport de grandissement". Le Graal, c’est le 1:1. Ça veut dire que votre petite bête, sur le capteur, fait exactement la même taille qu’en vrai. C’est la règle d’or. Au-dessous (genre 1:2), vous faites de la proxi, au-dessus (genre 2:1) vous faites de la macro. 
 
-|  Proxi (1:10 ➡ 1:1) | Macro (1:1 ➡ 2:1)  | Hypermacro (2:1 ➡ 10:1)  |
-|:---:|:---:|:---:|
-|   ![proxi.jpg](/images/macros/coelioxys/proxi.jpg) | ![macro.jpg](/images/macros/coelioxys/macro.jpg) | ![hypermacro.jpg](/images/macros/coelioxys/hypermacro.jpg)|
+<figure class="macro-comparison">
+  <table>
+    <thead>
+      <tr>
+        <th style="text-align: center;">Proxi (1:10 à 1:1)</th>
+        <th style="text-align: center;">Macro (1:1 à 2:1)</th>
+        <th style="text-align: center;">Hypermacro (2:1 à 10:1)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="text-align: center;">
+          <img src="/images/macros/coelioxys/proxi.jpg" alt="Coelioxys afer en proxi" width="240"  loading="lazy">
+        </td>
+        <td style="text-align: center;">
+          <img src="/images/macros/coelioxys/macro.jpg" alt="Coelioxys afer en macro" width="240"  loading="lazy">
+        </td>
+        <td style="text-align: center;">
+          <img src="/images/macros/coelioxys/hypermacro.jpg" alt="Coelioxys afer en hypermacro" width="240" loading="lazy">
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <figcaption style="text-align: center;">Exemple avec <em>Coelioxys afer</em>, une abeille coucou</figcaption>
+</figure>
 
-Exemple avec Coelioxys afer, une abeille coucou
 
 
-C'est simple, c'est propre.  
+C'est une définition simple, propre.  
 
 Quoique...  
 
@@ -57,6 +78,12 @@ En fait, pas du tout.gim
 
 ## La théorie avec une limite purement physique
 Le truc, c'est qu'en pratique, on juge une photo à son rendu, pas à sa fiche technique. 
+
+<figure>
+  <img src="/images/macros/howto/cocotest.jpg" alt="Coco test">
+  <figcaption>À votre avis ? Macro ou proxi ?</figcaption>
+</figure>
+
 
 Et c'est là que le *zbeul* commence : le facteur de recadrage. Un rapport 1:1 sur un capteur moyen format (très grand) ne donnera pas le même résultat visuel qu'un 1:1 sur un capteur APS-C (petit). Ajoutez à cela la définition folle des capteurs actuels qui permet de recadrer dans l'image, et vous comprenez pourquoi la théorie devient vite relative.
 
