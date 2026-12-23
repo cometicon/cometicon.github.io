@@ -23,7 +23,7 @@ intraoral scans, built the MLOps pipelines to retrain and deploy them, and
 facilitated the team’s Agile workflows.
 
 **Spine research.** My PhD (Université Grenoble Alpes, with Inria’s Morpheo team,
-Anatoscope and Grenoble Alpes University Hospital) focused on adolescent
+Anatoscope and Grenoble Alpes University Hospital) was an industrial project focused on adolescent
 scoliosis: inferring the 3D spine from depth maps of the back, and building
 subject-specific kinematic digital twins for 4D trunk analysis.
 [More about my PhD](https://cometicon.github.io/en/phd).

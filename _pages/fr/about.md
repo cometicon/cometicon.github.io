@@ -21,11 +21,11 @@ j’ai conçu et déployé des modèles de deep learning (aperçus [ici](https:/
 scans intra-oraux 3D, développé les pipelines MLOps pour les réentraîner et les
 déployer, et animé les pratiques Agile de l’équipe.
 
-**Recherche sur le rachis de l'enfant.** Ma thèse (Université Grenoble Alpes, avec l’équipe
+**Recherche sur le rachis de l'enfant.** Ma thèse (CIFRE, Université Grenoble Alpes, avec l’équipe
 Morpheo d’Inria, Anatoscope et le CHU Grenoble Alpes) portait sur la scoliose de
 l’adolescent : inférence du rachis en 3D à partir de cartes de profondeur du dos
 et construction de jumeaux numériques cinématiques personnalisés pour l’analyse
-4D du tronc.
+4D du tronc. J'ai développé d'autres outils automatisés pour la simulation du rachis.
 [En savoir plus sur ma thèse](https://cometicon.github.io/fr/phd).
 
 **Logiciel scientifique.** Auparavant, chez Inria, j’ai développé des outils open
