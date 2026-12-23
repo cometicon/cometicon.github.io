@@ -33,8 +33,7 @@ molecular phylogeny, including Treerecs and Seaview 5.
 
 I particularly enjoy problems where research, algorithms and software engineering meet.
 
-[Read my CV](https://cometicon.github.io/en/cv) or
-[get in touch](https://cometicon.github.io/contact).
+[Read my CV](https://cometicon.github.io/en/cv)
 
 ## Selected work
 

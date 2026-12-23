@@ -33,8 +33,7 @@ source pour la phylogénie moléculaire, notamment Treerecs et Seaview 5.
 
 J’aime aborder les problématiques complexes, à la croisée de la recherche, de l’algorithmique et du génie logiciel.
 
-[Consulter mon CV](https://cometicon.github.io/fr/cv) ou
-[me contacter](https://cometicon.github.io/contact).
+[Consulter mon CV](https://cometicon.github.io/fr/cv)
 
 ## Sélection de travaux
 
