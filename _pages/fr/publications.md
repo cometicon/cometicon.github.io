@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Contributions"
-permalink: /fr/publications/
+permalink: /fr/publications
 author_profile: true
 ---
 WIP

@@ -53,7 +53,7 @@ An other challenge is to reduce the patient's X-ray exposure during both the dia
 
 
 ## Publications/Communications
-Communications related to my works in the [Contributions section](/publications/)
+Communications related to my works in the [Contributions section](/en/publications)
 
 PhD manuscript: https://theses.hal.science/tel-04594309
 

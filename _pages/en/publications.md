@@ -3,7 +3,7 @@ layout: archive
 title: "Contributions"
 lang: en
 ref: publications
-permalink: /en/publications/
+permalink: /en/publications
 author_profile: true
 redirect_from:
   - /publications
