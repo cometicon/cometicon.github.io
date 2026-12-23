@@ -1,9 +1,13 @@
 ---
-
-permalink: /en/other_activities
 ref: other_activities
-lang: en
-title: "Other activities"
+permalink: /en/other_activities
+title: "Bienvenue 👋"
+author_profile: true
+layout: single_noshare
+lang: fr
+redirect_from:
+    - /fr/other_activities
+    - /other_activities
 ---
 
 ## <i class="fas fa-camera"></i> Photography

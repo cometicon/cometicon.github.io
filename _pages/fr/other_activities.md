@@ -1,5 +1,5 @@
 ---
-permalink: /fr/other_activities/
+permalink: /fr/other_activities
 title: "Other activities"
 ---
 

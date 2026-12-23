@@ -7,7 +7,6 @@ layout: single_noshare
 lang: fr
 redirect_from:
     - /
-    - /about 
     - /fr/about/
 ---
 
