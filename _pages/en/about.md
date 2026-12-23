@@ -26,14 +26,14 @@ facilitated the team’s Agile workflows.
 Anatoscope and Grenoble Alpes University Hospital) was an industrial project focused on adolescent
 scoliosis: inferring the 3D spine from depth maps of the back, and building
 subject-specific kinematic digital twins for 4D trunk analysis.
-[More about my PhD](https://cometicon.github.io/en/phd).
+[More about my PhD](/phd).
 
 **Scientific software.** Earlier, at Inria, I developed open-source tools for
 molecular phylogeny, including Treerecs and Seaview 5.
 
 I particularly enjoy problems where research, algorithms and software engineering meet.
 
-[Read my CV](https://cometicon.github.io/en/cv)
+[Read my CV](/en/cv)
 
 ## Selected work
 
@@ -46,4 +46,4 @@ I particularly enjoy problems where research, algorithms and software engineerin
 
 I’m also a macro photographer, with an interest in local wildlife. My work was
 shortlisted in the eighth [Close-up Photographer of the Year](https://www.cupoty.com/)
-competition. [See my macrophotography (fr page)](https://cometicon.github.io/fr/macrophotography).
+competition. [See my macrophotography (fr page)](/macrophotography).
