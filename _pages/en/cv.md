@@ -31,7 +31,7 @@ Combining expertise in research, engineering, and Agile methodologies, I design 
 
 
 ## <i class="fas fa-briefcase"></i> Experience
-- **2025-2026** R&D engineer at [Circle Dental](https://www.circle.one/) (France)
+- **2025-2026** R&D engineer at [Circle Dental (Anatoscope)](https://www.circle.one/) (France)
 - **2024-2025** R&D engineer at [Anatoscope](http://morpheo.inrialpes.fr/) for [Circle Dental](https://www.circle.one/) (France)
   * Designed, trained, and deployed deep learning models for automated analysis of 3D intraoral scans (IOS)
   * Maintained continuous technology watch, designed architectures, and selected implementation methods

@@ -30,7 +30,7 @@ Alliant une double expertise en recherche et en ingénierie ainsi qu'une maîtri
 - **2010-2013** Licence en Biologie et Bio-informatique à l'Université de Lyon (France)   
 
 ## <i class="fas fa-briefcase"></i> Expérience
-- **2025-2026** Ingénieur R&D chez [Circle Dental](https://www.circle.dental/) (France)
+- **2025-2026** Ingénieur R&D chez [Circle Dental (Anatoscope)](https://www.circle.dental/) (France)
 
 - **2024-2025** Ingénieur R&D chez [Anatoscope](https://www.anatoscope.com/) pour [Circle Dental](https://www.circle.dental/) (France)
 
