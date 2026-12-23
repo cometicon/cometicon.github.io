@@ -46,4 +46,4 @@ I particularly enjoy problems where research, algorithms and software engineerin
 
 I’m also a macro photographer, with an interest in local wildlife. My work was
 shortlisted in the eighth [Close-up Photographer of the Year](https://www.cupoty.com/)
-competition. [See my macrophotography](https://cometicon.github.io/en/macrophotography).
+competition. [See my macrophotography (fr page)](https://cometicon.github.io/fr/macrophotography).
