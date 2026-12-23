@@ -18,7 +18,7 @@ I build methods and software to analyse, reconstruct and model complex 3D data,
 mainly for health applications.
 
 **Digital dentistry.** At [Circle](https://www.circle.dental/) (Anatoscope), I
-designed and deployed deep learning models for the automated analysis of 3D
+designed and deployed deep learning models ([here](https://www.circle.one/ia-collaborative) for example) for the automated analysis of 3D
 intraoral scans, built the MLOps pipelines to retrain and deploy them, and
 facilitated the team’s Agile workflows.
 

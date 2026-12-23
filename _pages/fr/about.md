@@ -17,7 +17,7 @@ Je conçois des méthodes et des logiciels pour analyser, reconstruire et modél
 des données 3D complexes, principalement pour des applications en santé.
 
 **Dentisterie numérique.** Chez [Circle](https://www.circle.dental/) (Anatoscope),
-j’ai conçu et déployé des modèles de deep learning pour l’analyse automatisée de
+j’ai conçu et déployé des modèles de deep learning (aperçus [ici](https://www.circle.one/ia-collaborative)) pour l’analyse automatisée de
 scans intra-oraux 3D, développé les pipelines MLOps pour les réentraîner et les
 déployer, et animé les pratiques Agile de l’équipe.
 
