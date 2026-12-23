@@ -76,7 +76,7 @@ C'est une définition simple, propre.
 
 Quoique...  
 
-En fait, pas du tout.gim
+En fait, pas du tout...
 
 ## La théorie avec une limite purement physique
 Le truc, c'est qu'en pratique, on juge une photo à son rendu, pas à sa fiche technique. 
