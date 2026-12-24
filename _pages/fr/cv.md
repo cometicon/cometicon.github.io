@@ -19,7 +19,7 @@ Ingénieur R&D et Docteur en Informatique spécialisé en Deep Learning et visio
 Alliant une double expertise en recherche et en ingénierie ainsi qu'une maîtrise des méthodologies Agiles, je conçois et mène des projets d'apprentissage profond, de modélisation et de simulation.
 
 ## <i class="fas fa-graduation-cap"></i> Formation
-- **2020-2023** Doctorat en Informatique à l'Université Grenoble-Alpes (France)  
+- **2020-2023** Doctorat CIFRE en Informatique à l'Université Grenoble-Alpes (France)  
 
   * Titre de la thèse : *Apprentissage de motifs de la scoliose à partir de modèles anatomiques et de capture de mouvement*
 - **2013-2016** Diplôme d'ingénieur en Bio-informatique et modélisation à l'INSA Lyon (France)   

@@ -23,22 +23,22 @@ Combining expertise in research, engineering, and Agile methodologies, I design 
 
 
 ## <i class="fas fa-graduation-cap"></i> Education
-- **2020-2023** Doctoral degree in Computer Science at Université Grenoble-Alpes (France)  
+- **2020-2023** Doctoral degree (CIFRE) in Computer Science at Université Grenoble-Alpes (France)  
   * Thesis title: *Learning scoliosis patterns using anatomical models and motion capture*
 - **2013-2016** Engineer's degree in Bioinformatics and modelling at Insa Lyon (France)   
 - **2010-2013** Bachelor's degree in Biology, Bioinformatics at Université de Lyon (France)   
 
 
 ## <i class="fas fa-briefcase"></i> Experience
-- **2024-2026** R&D engineer at [Anatoscope](https://www.anatoscope.com/) and [Circle Dental](https://www.circle.one/) (France)
-  * Designed, trained, and deployed deep learning models for automated analysis of 3D intraoral scans (IOS)
+- **2024-2026** ML engineer at [Anatoscope](https://www.anatoscope.com/) and [Circle Dental](https://www.circle.one/) (France)
+  * Designed, trained, and deployed deep learning models for automated analysis of 3D intraoral scans
   * Maintained continuous technology watch, designed architectures, and selected implementation methods
   * Built and deployed end-to-end MLOps pipelines for automated model retraining and deployment
   * Implemented CI/CD workflows for ML models and performed code reviews, preventing regressions and ensuring code quality
   * Optimized 3D data pipelines for commercial software integration
   * Acted as Agile facilitator and developer, handling task breakdown, value assignment, and prioritization
 
-- **2019-2023** R&D engineer, Ph.D student at [Anatoscope](https://www.anatoscope.com/) and [Inria team Morpheo](https://morpheo.inrialpes.fr) (France)  
+- **2019-2023** R&D/ML engineer, Ph.D student at [Anatoscope](https://www.anatoscope.com/) and [Inria team Morpheo](https://morpheo.inrialpes.fr) (France)  
   * Ph.D project (CIFRE) between Anatoscope, Inria team Morpheo and Grenoble Hospital. More details in the page [PhD](/phd/). I've also been involved in industrial projects.
   * Industrial R&D: conducted joint research on medical image processing, 3D anatomical modeling, and simulation of scoliotic spines
   * Algorithm design: developed novel machine learning methods integrating motion capture data into 3D structural spine models
