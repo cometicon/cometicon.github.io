@@ -5,8 +5,6 @@ ref: macrophotography
 lang: fr
 ---
 
-# WIP
-
 <div style="text-align: center;">
   <img src="/images/combi_photos.png" alt="Photos" style="width:100%; margin-bottom: 20px;">
 </div>

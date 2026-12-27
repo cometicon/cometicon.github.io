@@ -9,7 +9,7 @@ main:
   - title: "Publications"
     url: /fr/publications
 
-  - title: "Macrophotographie"
+  - title: "How to macro"
     url: /fr/macrophotography
 
   - title: "Code"
@@ -24,7 +24,7 @@ main:
   #- title: "Portfolio"
   #  url: /portfolio
 
-  - title: "Other"
+  - title: "Autres"
     url: /fr/other_activities
 
   - title: "Posts"
