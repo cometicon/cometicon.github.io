@@ -90,6 +90,6 @@ Combining expertise in research, engineering, and Agile methodologies, I design 
 
 ## <i class="fas fa-palette"></i> Hobbies
 - Graphics: infographics, illustration, drawing and digital painting: [here](/other_activities)
-- Photography: nature and wildlife, hyper/macrophotography: [here](/macrophotography) (@cometicon.macros)
+- Photography: nature and wildlife, hyper/macrophotography: [here](/en/macrophotography) (@cometicon.macros)
 - Scientific communication and mediation
 - Programming: <img src="/images/logo_cpp.png" width="15" height="15">, <img src="/images/logo_python.png" width="15" height="15"> various side projects in simulation and artificial life

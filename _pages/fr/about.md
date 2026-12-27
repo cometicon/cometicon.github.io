@@ -25,7 +25,7 @@ Morpheo d’Inria, Anatoscope et le CHU Grenoble Alpes) portait sur la scoliose 
 l’adolescent : inférence du rachis en 3D à partir de cartes de profondeur du dos
 et construction de jumeaux numériques cinématiques personnalisés pour l’analyse
 4D du tronc. J'ai développé d'autres outils automatisés pour la simulation du rachis.
-[En savoir plus sur ma thèse](/phd).
+[En savoir plus sur ma thèse](/fr/phd).
 
 **Logiciel scientifique.** Auparavant, chez Inria, j’ai développé des outils open
 source pour la phylogénie moléculaire, notamment Treerecs et Seaview 5.
@@ -46,4 +46,4 @@ J’aime aborder les problématiques complexes, à la croisée de la recherche, 
 Je pratique aussi la macrophotographie et m’intéresse à la faune locale. Mon
 travail a été présélectionné lors de la huitième édition du concours
 [Close-up Photographer of the Year](https://www.cupoty.com/).
-[Voir mes macrophotographies](/macrophotography).
+[Voir mes macrophotographies](/fr/macrophotography).

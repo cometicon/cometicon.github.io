@@ -96,7 +96,7 @@ Alliant une double expertise en recherche et en ingénierie ainsi qu'une maîtri
 ## <i class="fas fa-palette"></i> Centres d'intérêt
 - Arts graphiques : infographie, illustration, dessin et peinture numérique : [ici](/other_activities)
 
-- Photographie : nature et faune sauvage, hyper/macrophotographie : [ici](/macrophotography) (@cometicon.macros)
+- Photographie : nature et faune sauvage, hyper/macrophotographie : [ici](/fr/macrophotography) (@cometicon.macros)
 
 - Communication et médiation scientifique
 
