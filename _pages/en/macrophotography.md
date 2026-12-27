@@ -11,6 +11,11 @@ title: <i class="fas fa-camera"></i> How to macro
 
 {% include toc %}
 
+---
+*Note : translated directly from french with an AI translator*
+
+---
+
 *How do you manage to produce these images?*  
 *What gear do you use?*  
 *Is what I do “real” macro?*  

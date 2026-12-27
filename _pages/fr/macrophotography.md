@@ -1,6 +1,6 @@
 ---
 permalink: /fr/macrophotography
-title: <i class="fas fa-camera"></i> La Macrophotographie
+title: <i class="fas fa-camera"></i> How to macro
 ref: macrophotography
 lang: fr
 ---
@@ -10,7 +10,6 @@ lang: fr
 </div>
 
 {% include toc %}
-
 
 
 *Comment arrives-tu à produire ces images ?*  
