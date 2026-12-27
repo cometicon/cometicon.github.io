@@ -3,13 +3,9 @@ ref: phd
 permalink: /en/phd
 lang: en
 title: "PhD: Learning Scoliosis Patterns using Anatomical Models and Motion Capture"
-
-redirect_from:
-  - /phd
-  - /fr/phd
 ---
 
-You can find my PhD manuscript here : https://theses.hal.science/tel-04594309
+You can find my PhD manuscript here : [https://theses.hal.science/tel-04594309](https://theses.hal.science/tel-04594309) 
 
 ## Summary of the project
 In our research, we employ various techniques to digitize the human body creating digital twins of individuals with spinal deformities. Our project focuses on patients with Adolescent Idiopathic Scoliosis (AIS), characterized by deformities that evolve during adolescence.
